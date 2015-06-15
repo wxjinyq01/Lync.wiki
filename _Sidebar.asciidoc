@@ -1,2 +1,2 @@
 eSDK 开源社区简介
-https://github.com/wxjinyq01/Lync/wiki/_Sidebar/_edit[name ]
+https://github.com/wxjinyq01/Lync/wiki/Home1[link]
